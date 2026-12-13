@@ -1,0 +1,45 @@
+{
+  "name": "Midnight Story - Loan Risk",
+  "dataColors": ["#22D3EE", "#A78BFA", "#F472B6", "#FBBF24", "#34D399", "#F87171", "#60A5FA", "#FB923C", "#2DD4BF", "#C084FC"],
+  "background": "#16213A",
+  "foreground": "#F8FAFC",
+  "tableAccent": "#22D3EE",
+  "good": "#34D399",
+  "neutral": "#FBBF24",
+  "bad": "#F87171",
+  "maximum": "#F87171",
+  "center": "#FBBF24",
+  "minimum": "#34D399",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Bold", "color": "#FFFFFF" },
+    "title":   { "fontSize": 13, "fontFace": "Segoe UI Semibold", "color": "#F8FAFC" },
+    "header":  { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#F8FAFC" },
+    "label":   { "fontSize": 11, "fontFace": "Segoe UI Semibold", "color": "#CBD5E1" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#16213A" } }, "transparency": 15 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#334766" } }, "radius": 16 }],
+        "dropShadow": [{ "show": true }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#F8FAFC" } }, "fontSize": 13 }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#CBD5E1" } }, "gridlineShow": false }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#CBD5E1" } }, "gridlineShow": false }],
+        "labels": [{ "color": { "solid": { "color": "#FFFFFF" } } }],
+        "legend": [{ "labelColor": { "solid": { "color": "#E2E8F0" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{ "fontColor": { "solid": { "color": "#FFFFFF" } } }],
+        "items": [{ "fontColor": { "solid": { "color": "#FFFFFF" } }, "background": { "solid": { "color": "#1E2B47" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#0B1120" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#0B1120" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
